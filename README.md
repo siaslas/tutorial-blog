@@ -1,43 +1,23 @@
-# Astro Starter Kit: Minimal
+# Tutorial Blog
 
-```sh
-npm create astro@latest -- --template minimal
+An Astro learning project with page routes, layouts, and blog content. The existing homepage is a tutorial scaffold.
+
+## Setup and usage
+
+Requires Git, Node.js compatible with the checked-in Astro 5 dependency, and npm. Use Node.js 22.12+ for this checkout.
+
+```bash
+git clone https://github.com/siaslas/tutorial-blog.git
+cd tutorial-blog
+npm ci
+npm run dev
 ```
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+Open the URL printed by Astro, normally <http://localhost:4321>. Edit routes in `src/pages/` and keep assets referenced by those pages alongside the project.
 
-## 🚀 Project Structure
-
-Inside of your Astro project, you'll see the following folders and files:
-
-```text
-/
-├── public/
-├── src/
-│   └── pages/
-│       └── index.astro
-└── package.json
+```bash
+npm run build
+npm run preview
 ```
 
-Astro looks for `.astro` or `.md` files in the `src/pages/` directory. Each page is exposed as a route based on its file name.
-
-There's nothing special about `src/components/`, but that's where we like to put any Astro/React/Vue/Svelte/Preact components.
-
-Any static assets, like images, can be placed in the `public/` directory.
-
-## 🧞 Commands
-
-All commands are run from the root of the project, from a terminal:
-
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `npm install`             | Installs dependencies                            |
-| `npm run dev`             | Starts local dev server at `localhost:4321`      |
-| `npm run build`           | Build your production site to `./dist/`          |
-| `npm run preview`         | Preview your build locally, before deploying     |
-| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro -- --help` | Get help using the Astro CLI                     |
-
-## 👀 Want to learn more?
-
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+The build writes `dist/`; preview serves that output locally. This repository does not define a deployment workflow; publish the generated `dist/` with a static host of your choice.
